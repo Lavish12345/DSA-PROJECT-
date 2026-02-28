@@ -1,0 +1,145 @@
+.testimonials {
+  padding: 80px 20px;
+  background: linear-gradient(135deg, rgba(10, 20, 40, 0.8), rgba(15, 25, 50, 0.8));
+  border-top: 1px solid rgba(255, 0, 255, 0.1);
+}
+
+.testimonials-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  margin-bottom: 80px;
+}
+
+.testimonial-card {
+  background: rgba(15, 25, 50, 0.8);
+  border: 1px solid rgba(255, 0, 255, 0.1);
+  border-radius: 12px;
+  padding: 28px;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(255, 0, 255, 0.3);
+  box-shadow: 0 12px 40px rgba(255, 0, 255, 0.1);
+}
+
+.star-rating {
+  display: flex;
+  gap: 4px;
+}
+
+.star {
+  color: #ffaa00;
+  font-size: 16px;
+}
+
+.testimonial-content {
+  font-size: 14px;
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.8);
+  font-style: italic;
+  margin: 0;
+  flex: 1;
+}
+
+.testimonial-author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 0, 255, 0.1);
+}
+
+.avatar {
+  font-size: 32px;
+  min-width: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.author-info h4 {
+  margin: 0 0 4px 0;
+  font-size: 14px;
+  color: #fff;
+}
+
+.author-info p {
+  margin: 0;
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.author-info .company {
+  color: rgba(255, 0, 255, 0.8);
+  font-weight: 600;
+}
+
+.case-studies {
+  background: rgba(15, 25, 50, 0.8);
+  border: 1px solid rgba(255, 0, 255, 0.2);
+  border-radius: 12px;
+  padding: 48px;
+}
+
+.case-studies h3 {
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 40px;
+  color: #fff;
+}
+
+.use-cases-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+}
+
+.use-case {
+  text-align: center;
+  padding: 24px;
+  background: rgba(255, 0, 255, 0.05);
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.use-case:hover {
+  background: rgba(255, 0, 255, 0.1);
+  transform: translateY(-4px);
+}
+
+.use-case .icon {
+  font-size: 40px;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.use-case h4 {
+  margin: 0 0 8px 0;
+  color: #fff;
+  font-size: 16px;
+}
+
+.use-case p {
+  margin: 0;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.7);
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .case-studies {
+    padding: 32px 20px;
+  }
+}
